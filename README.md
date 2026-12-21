@@ -1,2 +1,2 @@
 # landingpage
-A basic landing page. 
+A landing page project designed by The Odin Project. 
