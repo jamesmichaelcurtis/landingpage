@@ -1,0 +1,10 @@
+@font-face {
+    font-family: "roboto";
+    src: url(./fonts/roboto/Roboto-VariableFont_wdth,wght.ttf);
+}
+
+body {
+    font-family: roboto, sans-serif, 'Times New Roman', Times, serif;
+    display: flex;
+    flex-direction: column;
+}
